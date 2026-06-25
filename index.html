@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Raj | Portfolio - B.Tech CSE & AI Developer</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Aditya Raj, B.Tech Computer Science & Engineering student at MIT Muzaffarpur. Showcasing projects in Agentic AI, RC Aircraft development, and Data Analysis.">
+    <meta name="keywords" content="Aditya Raj, Computer Science, Portfolio, MIT Muzaffarpur, Agentic AI, RC Plane, Web Developer, Java, Python">
+    <meta name="author" content="Aditya Raj">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aditya Raj | Portfolio">
+    <meta property="og:description" content="Explore the portfolio of Aditya Raj, specializing in AI simulations, RC aircraft engineering, and core Computer Science.">
+    <meta property="og:image" content="assets/profile_pic.jpeg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Space-Flight Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-symbol">&lt;</span>ADITYA<span class="logo-accent">.RAJ</span><span class="logo-symbol">/&gt;</span>
+            </a>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigationMenu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#timeline" class="nav-link">Journey</a>
+                <a href="#certifications" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link contact-btn">Let's Connect</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="badge">Welcome to my Digital Space</div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Aditya Raj</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    I build <span class="typewriter" id="typewriter" data-words='["Agentic AI Labs", "Aerodynamic RC Aircraft", "Robust Software Solutions", "Data Insights"]'></span>
+                    <span class="cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    B.Tech Computer Science student at MIT Muzaffarpur. Bridging the gap between software engineering, artificial intelligence, and aerospace design.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View Work
+                        <svg class="btn-icon" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glowing-circle-back"></div>
+                <div class="hero-model-container">
+                    <img src="assets/profile_pic.jpeg" alt="Aditya Raj" class="hero-img">
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">A glimpse into my background, passions, and educational driver</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-card glass-card">
+                        <div class="card-glow"></div>
+                        <h3>Innovating at the Intersection of CS & Hardware</h3>
+                        <p>
+                            I am a passionate <strong>B.Tech Computer Science & Engineering</strong> student at <strong>Muzaffarpur Institution of Technology</strong> (2024 - 2028). My interest lies in exploring advanced computing domains like <strong>Artificial Intelligence</strong>, combined with hands-on hardware engineering such as radio-controlled aircraft development.
+                        </p>
+                        <p>
+                            I love building software systems that make processes smart, visual, and highly efficient. Whether training AI models, building Streamlit dashboards, analyzing steel plant industrial data, or tuning RC aircraft wing configurations, I approach every challenge with logic and determination.
+                        </p>
+                        <div class="about-info-list">
+                            <div class="info-item">
+                                <span class="info-label">Email:</span>
+                                <span class="info-value"><a href="mailto:abhishekraj19082008@gmail.com">abhishekraj19082008@gmail.com</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Phone:</span>
+                                <span class="info-value"><a href="tel:+919234940357">+91 9234940357</a></span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Location:</span>
+                                <span class="info-value">MIT Muzaffarpur, Bihar, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats-grid">
+                        <div class="stat-card glass-card">
+                            <span class="stat-num">7.83</span>
+                            <span class="stat-label">B.Tech CGPA</span>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <span class="stat-num">2+</span>
+                            <span class="stat-label">Core Projects</span>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <span class="stat-num">2</span>
+                            <span class="stat-label">Tech Internships</span>
+                        </div>
+                        <div class="stat-card glass-card">
+                            <span class="stat-num">1</span>
+                            <span class="stat-label">Podium Finish (RC Event)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p class="section-subtitle">The tools, languages, and technical frameworks I use to bring ideas to life</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skills-category glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="category-title">
+                            <svg class="category-icon" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            Programming Languages
+                        </h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="90"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">C Language</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML5 / CSS3</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="90"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Core CS -->
+                    <div class="skills-category glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="category-title">
+                            <svg class="category-icon" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                            Core Computer Science
+                        </h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Data Structures & Algorithms</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">OOPs (Java)</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="75"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Operating Systems</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Linux Commands / Git</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="85"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Software & Other -->
+                    <div class="skills-category glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="category-title">
+                            <svg class="category-icon" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="9" y1="9" x2="21" y2="9"></line><line x1="9" y1="15" x2="21" y2="15"></line></svg>
+                            Software & Tools
+                        </h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">VS Code</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="95"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Overleaf (LaTeX)</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="85"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Data Analysis (Pandas/NumPy)</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="80"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">MS Office Suite</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-track"><div class="skill-progress" style="width: 0%" data-val="90"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">A display of hardware and software projects highlighting my engineering journey</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1: Agentic AI -->
+                    <div class="project-card glass-card" data-project="project-ai">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_ai.png" alt="Agentic AI Virtual Lab Showcase" class="project-img">
+                            <div class="project-overlay">
+                                <span class="view-details-txt">Click to View System Architecture</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">AI Simulation</span>
+                                <span class="tag">Streamlit</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            <h3 class="project-title">Agentic AI Virtual Lab</h3>
+                            <p class="project-desc">
+                                A Streamlit-based virtual lab that simulates seven real-world multi-agent AI workflows for learning, workflow automation, and skill-gap analysis.
+                            </p>
+                            <button class="project-link-btn" aria-label="Open details modal for Agentic AI Virtual Lab">
+                                Explore Details 
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Garuda 1.0 -->
+                    <div class="project-card glass-card" data-project="project-rc">
+                        <div class="project-img-wrapper">
+                            <img src="assets/project_rc.png" alt="Garuda 1.0 RC Plane Showcase" class="project-img">
+                            <div class="project-overlay">
+                                <span class="view-details-txt">Click to View Aerodynamics & Spec Sheets</span>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="tag">Hardware</span>
+                                <span class="tag">Aerodynamics</span>
+                                <span class="tag">RC Plane</span>
+                            </div>
+                            <h3 class="project-title">Garuda 1.0 - The RC Plane</h3>
+                            <p class="project-desc">
+                                Designed and developed a radio-controlled aircraft capable of stable and controlled flight. Ranked 2nd in TechMiTi'25!
+                            </p>
+                            <button class="project-link-btn" aria-label="Open details modal for Garuda RC Plane">
+                                Explore Details
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Combined Timeline -->
+        <section id="timeline" class="timeline-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Education & Experience</h2>
+                    <p class="section-subtitle">My academic foundations and hands-on professional journey</p>
+                </div>
+                
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item education" data-side="left">
+                        <div class="timeline-dot">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2024 - 2028</span>
+                            <h3 class="timeline-title">B.Tech - Computer Science Engineering</h3>
+                            <h4 class="timeline-sub">Muzaffarpur Institution of Technology</h4>
+                            <p>Currently pursuing B.Tech in CSE. Maintaining a strong academic stand with a cumulative CGPA of <strong>7.83</strong>. Engaged actively in tech clubs and hands-on projects.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item experience" data-side="right">
+                        <div class="timeline-dot">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">Feb 2026</span>
+                            <h3 class="timeline-title">Volunteer Coordinator</h3>
+                            <h4 class="timeline-sub">IIChE ChEMATHON 2026 - By IIT Patna</h4>
+                            <p>Contributed to managing resources, coordinating student clusters, and ensuring smooth operations during the IIT Patna-backed national engineering challenge.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item experience" data-side="left">
+                        <div class="timeline-dot">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">July 2025</span>
+                            <h3 class="timeline-title">Vocational Trainee - Data Analysis</h3>
+                            <h4 class="timeline-sub">SNTI, Tata Steel, Jamshedpur</h4>
+                            <p>1-Month intensive industrial training focusing on raw manufacturing metrics. Leveraged Python and statistical libraries to extract operational insights and optimize pipeline checks.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item experience" data-side="right">
+                        <div class="timeline-dot">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"></path></svg>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">June 2025</span>
+                            <h3 class="timeline-title">Artificial Intelligence Intern</h3>
+                            <h4 class="timeline-sub">NIELIT, Muzaffarpur</h4>
+                            <p>2-Week specialized training on AI frameworks. Implemented basic machine learning models, computer vision applications, and neural networks concepts.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 -->
+                    <div class="timeline-item leadership" data-side="left">
+                        <div class="timeline-dot">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2024 - Present</span>
+                            <h3 class="timeline-title">Sub-Coordinator & IT Lead</h3>
+                            <h4 class="timeline-sub">MOXIE Club & IT Working Group - MIT</h4>
+                            <p>Leading web infrastructure tasks, organizing tech bootcamps, and driving technical alignment within the official student club ecosystem of Muzaffarpur Institute of Technology.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 6 -->
+                    <div class="timeline-item education" data-side="right">
+                        <div class="timeline-dot">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2022 - 2024</span>
+                            <h3 class="timeline-title">12th Standard (Senior Secondary)</h3>
+                            <h4 class="timeline-sub">Kishan College</h4>
+                            <p>Completed higher secondary education in science stream with a score of <strong>78%</strong>.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 7 -->
+                    <div class="timeline-item education" data-side="left">
+                        <div class="timeline-dot">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
+                        </div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2020 - 2022</span>
+                            <h3 class="timeline-title">10th Standard (Secondary School)</h3>
+                            <h4 class="timeline-sub">Manas Bhumi Senior Sec. School</h4>
+                            <p>Completed secondary education with a performance index of <strong>86.2%</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements Section -->
+        <section id="certifications" class="certifications-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Certifications & Honors</h2>
+                    <p class="section-subtitle">Credentials and accolades validating my engineering competencies</p>
+                </div>
+                
+                <div class="certs-grid">
+                    <!-- Certificate 1 -->
+                    <div class="cert-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3 class="cert-title">Vocational Training in Data Analysis</h3>
+                        <p class="cert-issuer">SNTI, Tata Steel | 1 Month</p>
+                        <p class="cert-details">Analyzed steel plant operational logs and quality data streams using programmatic analytics modules.</p>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="cert-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                        </div>
+                        <h3 class="cert-title">Artificial Intelligence Internship</h3>
+                        <p class="cert-issuer">NIELIT, Muzaffarpur | 2 Weeks</p>
+                        <p class="cert-details">Completed core training in Deep Learning structures, standard vision libraries, and modeling workflows.</p>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="cert-card glass-card highlight-cert">
+                        <div class="card-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34"></path><path d="M12 2a4 4 0 0 0-4 4v8a4 4 0 0 0 8 0V6a4 4 0 0 0-4-4z"></path></svg>
+                        </div>
+                        <h3 class="cert-title">2nd Place - TechMiTi'25</h3>
+                        <p class="cert-issuer">RC Plane Event | TECHMITI 2025</p>
+                        <p class="cert-details">Recognized for structural aerodynamics, structural integrity, and stable flight performance of the Garuda 1.0 aircraft.</p>
+                    </div>
+
+                    <!-- Certificate 4 -->
+                    <div class="cert-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                        </div>
+                        <h3 class="cert-title">Voluntary Videography service</h3>
+                        <p class="cert-issuer">TechMiTi’25 | Media Wing</p>
+                        <p class="cert-details">Rendered drone footage, dynamic edits, and promotional media coverage support for the annual tech festival.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Let's collaborate, discuss tech ideas, or connect professionally</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Contact Info Panel -->
+                    <div class="contact-info-panel glass-card">
+                        <div class="card-glow"></div>
+                        <h3>Reach Out Directly</h3>
+                        <p>Feel free to get in touch if you are looking for a software or hardware engineering intern, want to talk about AI, or want to discuss aircraft modeling designs.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="c-method">
+                                <div class="c-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="c-txt">
+                                    <span>Email Address</span>
+                                    <a href="mailto:abhishekraj19082008@gmail.com">abhishekraj19082008@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="c-method">
+                                <div class="c-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="c-txt">
+                                    <span>Phone Number</span>
+                                    <a href="tel:+919234940357">+91 9234940357</a>
+                                </div>
+                            </div>
+                            <div class="c-method">
+                                <div class="c-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="c-txt">
+                                    <span>Campus Base</span>
+                                    <span>MIT Muzaffarpur, Bihar, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-connect">
+                            <h4>Connect Socially</h4>
+                            <div class="social-links">
+                                <a href="https://www.linkedin.com/in/aditya-raj-mit-cse/" target="_blank" rel="noopener noreferrer" class="social-btn linkedin" aria-label="LinkedIn Profile">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </a>
+                                <a href="https://github.com/adity1492" target="_blank" rel="noopener noreferrer" class="social-btn github" aria-label="GitHub Profile">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-panel glass-card">
+                        <div class="card-glow"></div>
+                        <h3>Send a Message</h3>
+                        <form id="contactForm" onsubmit="event.preventDefault(); alert('Thank you for reaching out! This is a demo submission. In a deployed state, this form connects to a backend mail service.');">
+                            <div class="form-group">
+                                <input type="text" id="name" required placeholder=" " class="form-input">
+                                <label for="name" class="form-label">Full Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" required placeholder=" " class="form-input">
+                                <label for="email" class="form-label">Email Address</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" placeholder=" " class="form-input">
+                                <label for="subject" class="form-label">Subject</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" required rows="5" placeholder=" " class="form-input"></textarea>
+                                <label for="message" class="form-label">Your Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                Send Message
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aditya Raj. Made with passion & precision.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/aditya-raj-mit-cse/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://github.com/adity1492" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Details Modals -->
+    <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-container glass-card">
+            <button class="modal-close" id="modalClose" aria-label="Close details dialog">&times;</button>
+            <div class="modal-content" id="modalContent">
+                <!-- Content gets injected dynamically by app.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
